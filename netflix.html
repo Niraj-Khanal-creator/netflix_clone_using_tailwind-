@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>netflix</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config={
+        theme:{
+        screens: {
+     
+      sm: '640px', 
+      md: '768px',   
+      lg: '1024px',  
+      xl: '1280px',  
+      '2xl': '1536px', 
+    },
+ 
+            extend:{
+                screens:{
+                    
+                     xs: {min:'480px',max:'640px'},  
+                     '3xl': '1920px' 
+            },
+                colors:{
+                    button:'#dc2626',
+                    wscolor2:'green',
+                }
+            }
+            
+            }
+        }
+    </script>
+</head>
+<body>
+<section class=" w-[100%] sm:h-[100vh] h-[80vh] bg-[url('static/background.jpg')] bg-center bg-cover bg-center text-white">
+    <div class="w-[100%] h-[100vh] bg-[rgba(0,0,0,0.5)]">
+        <header class="max-w-[1300px] mx-auto p-10">
+            <div class="grid sm:grid-cols-2 grid-cols-[30%_auto] px-[10px] items-center">
+                <figure class=""> <img src="static/netflix-2015-logo.svg" class="w-[148px]" srcset=""></figure>
+                <div class="flex justify-end gap-[10px]">
+                    <div class="relative">
+                        <svg class="absolute text-white top-[10px] left-[5px]" viewBox="0 0 16 16" width="16" height="16" data-icon="LanguagesSmall" data-icon-id=":Rhimld9qlban996:" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" role="img"><path fill="currentColor" fill-rule="evenodd" d="M10.77 5.33 10.5 6 9.34 8.94l-.57 1.44L7.33 14h1.78l.73-1.97h3.58l.74 1.97H16l-3.43-8.67zm-.15 4.6-.24.63h2.51l-1.26-3.35zm-1.1-5.09.1-.19h-3.2V2h-1.5v2.65H.55V6h3.77A11 11 0 0 1 0 10.43c.33.28.81.8 1.05 1.16 1.5-.91 2.85-2.36 3.88-4.02v5.1h1.49V7.52q.6.95 1.33 1.8l.57-1.43a12 12 0 0 1-1.34-1.9h2.09z" clip-rule="evenodd"></path></svg>
+                        <select name="" id="" class="bg-black text-white border-white border-[1px]  sm:p-[5px_25px]  p-[5px_20px] rounded-[5px]">
+                            <option value="English">English</option>
+                            <option value="Nepali">Nepali</option>
+                        </select>
+                    </div>
+                    <button class="bg-button text-white rounded-[5px] px-[10px]"> sign in</button>
+                </div>
+            </div>
+        </header> 
+        <div class="max-w-[1212px] mx-auto  text-white text-center sm:p-[150px] py-[50px]  " >
+         <h1 class="text-bold sm:text-[70px] text-[30px]">Unlimited movies, TV shows, and more</h1>
+         <h4 class="text-[30px] py-[15px]">Starts at $2.99. Cancel anytime.</h4>
+        <p class="text-[30px]">Ready to watch? Enter your email to create or restart your membership.</p>
+
+        <div class="max-w-[700px] mx-auto sm:px-[10px] px-[40px] mt-[30px]">
+            <form action="" class="grid sm:grid-cols-[70%_auto] gap-[20px] grid-cols-1">
+                <input type="email" class="bg-[transparent] border-white border-[1px] h-[50px] pl-[20px]" placeholder="Email adress">
+                <button class="bg-button text-white text-center
+                px[10px] rounded-[5px] py-20px">Get Started ></button>
+            </form>
+        </div>
+        </div>
+    </div>
+ </section>
+ <section class="w-[100%] min-h-screen bg-[rgba(0,0,0)]">
+    <h1 class="max-w-[1212px] mx-auto sm:py-[50px] py-[20px] px-5 sm:text-[30px] font-bold text-[20px] text-white">Trending Now</h1>
+    <div class=" max-w-[1212px] mx-auto py-5 px-5 gap-6  flex overflow-x-hidden overflow-y-auto scroll-smooth ">
+    
+        <div class="min-w-[220px] h-[320px] bg-[url(static/card1.jpg)] text-white rounded-[30px] flex hover:scale-105 duration-1000 bg-center bg-cover bg-no-repeat">
+        </div>
+   
+
+        <div class="min-w-[220px] h-[320px] bg-[url(static/card.jpeg)] text-white rounded-[30px] flex hover:scale-105 duration-1000 bg-center bg-cover bg-no-repeat"></div>
+        
+        <div class="min-w-[220px] h-[320px] bg-[url(static/card3.jpeg)] text-white rounded-[30px] flex hover:scale-105 duration-1000 bg-center bg-cover bg-no-repeat"></div>
+        
+        <div class="min-w-[220px] h-[320px] bg-[url(static/card4.jpg)] text-white rounded-[30px] flex hover:scale-105 duration-1000 bg-center bg-cover bg-no-repeat"></div>
+
+        <div class="min-w-[220px] h-[320px] bg-[url(static/card5.jpeg)] text-white rounded-[30px] flex hover:scale-105 duration-1000 bg-center bg-cover bg-no-repeat"></div>
+
+        <div class="min-w-[220px] h-[320px] bg-[url(static/card1.jpg)] text-white rounded-[30px] flex hover:scale-105 duration-1000 bg-center bg-cover bg-no-repeat"></div>
+
+    </div>
+    
+        <p class="text-3xl text-bold max-w-[1212px] sm:mx-auto  mt-[30px] py-2 text-white mx-5">More Reasons to Join</p>
+        <div class="max-w-[1212px] sm:mx-auto mx-5 shadow-lg text-white gap-4 grid sm:grid-cols-4  ">
+         <div class="bg-[#1E162A] text-xl p-[10px] relative sm:h-[350px] rounded-[10px] h-[200px]">
+            <p class="pb-4 text-2xl">Enjoy on your TV</p> 
+            <p>Watch on Smart TVs, Playstation, Xbox, Chromecast, Apple TV, Blu-ray players, and more.</p>
+         
+       <div class="absolute right-[10px] bottom-[20px]">
+            <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                 viewBox="0 0 72 72"
+                 class="w-20 h-20  ">
+                 <rect x="8" y="12" width="56" height="40" rx="3"
+                 fill="#2563eb" stroke="#000" stroke-width="2"/>
+
+                <rect x="33" y="52" width="6" height="6" fill="#444"/>
+
+                <rect x="20" y="58" width="32" height="4" rx="2" fill="#666"/>
+            </svg>
+     </div>
+    </div>
+     <div class="bg-[#1E162A] text-xl p-[10px] relative sm:h-[350px] rounded-[10px] h-[200px]">
+            <p class="pb-4 text-2xl">Download your shows to watch offline</p> 
+            <p>Save your favorites easily and always have something to watch.</p>
+         
+       <div class="absolute right-[10px] bottom-[20px]">
+            <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                 viewBox="0 0 72 72"
+                 class="w-20 h-20  ">
+                 <rect x="8" y="12" width="56" height="40" rx="3"
+                 fill="#2563eb" stroke="#000" stroke-width="2"/>
+
+                <rect x="33" y="52" width="6" height="6" fill="#444"/>
+
+                <rect x="20" y="58" width="32" height="4" rx="2" fill="#666"/>
+            </svg>
+     </div>
+    </div>
+     <div class="bg-[#1E162A] text-xl p-[10px] relative sm:h-[350px] rounded-[10px] h-[200px]">
+            <p class="pb-4 text-2xl">Watch everywhere</p> 
+            <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+         
+       <div class="absolute right-[10px] bottom-[20px]">
+            <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                 viewBox="0 0 72 72"
+                 class="w-20 h-20  ">
+                 <rect x="8" y="12" width="56" height="40" rx="3"
+                 fill="#2563eb" stroke="#000" stroke-width="2"/>
+
+                <rect x="33" y="52" width="6" height="6" fill="#444"/>
+
+                <rect x="20" y="58" width="32" height="4" rx="2" fill="#666"/>
+            </svg>
+     </div>
+    </div>
+     <div class="bg-[#1E162A] text-xl p-[10px] relative sm:h-[350px] rounded-[10px] h-[200px]">
+            <p class="pb-4 text-2xl">Create profiles for kids</p> 
+            <p>Send kids on adventures with their favorite characters in a space made just for them — free with your membership.</p>
+         
+       <div class="absolute right-[10px] bottom-[20px]">
+            <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                 viewBox="0 0 72 72"
+                 class="w-20 h-20  ">
+                 <rect x="8" y="12" width="56" height="40" rx="3"
+                 fill="#2563eb" stroke="#000" stroke-width="2"/>
+
+                <rect x="33" y="52" width="6" height="6" fill="#444"/>
+
+                <rect x="20" y="58" width="32" height="4" rx="2" fill="#666"/>
+            </svg>
+     </div>
+    </div>
+    </div>
+ </section>
+ <section class="min-h-screen w-[100%] text-white bg-black">
+   <div class="max-w-[1212px] sm:mx-auto mx-5 grid gap-10 pt-[50px] ">
+     <p class="sm:text-[30px] text-[20px] text-bold text-white ">Frequently Asked Questions ?</p>
+   
+        <div class="py-[30px] bg-[#2d2d2d] text-white relative px-5 sm:text-[30px] text-[20px]"><h3>what is netflix ?  <span class="absolute right-[20px] sm:text-[30px] text-[20px] ">+</span></h3>
+        </div>
+        
+        <div class="py-[30px] bg-[#2d2d2d] text-white relative px-5 sm:text-[30px] text-[20px]"><h3>How much does Netflix cost?  <span class="absolute right-[20px] sm:text-[30px]  px-[20px]">+</span></h3>
+        </div>
+        
+        <div class="py-[30px] bg-[#2d2d2d] text-white relative px-5 sm:text-[30px] text-[20px]"><h3>Where can i watch ? <span class="absolute right-[20px] sm:text-[30px]  px-[20px]">+</span></h3>
+        </div>
+        
+        <div class="py-[30px] bg-[#2d2d2d] text-white relative px-5 sm:text-[30px] text-[20px]"><h3>How do i cancel ?  <span class="absolute right-[20px] sm:text-[30px]  px-[20px]">+</span></h3>
+        </div>
+        
+        <div class="py-[30px] bg-[#2d2d2d] text-white relative px-5 sm:text-[30px] text-[20px]"><h3>What can i watch on Netflix ? <span class="absolute right-[20px] sm:text-[30px]  px-[20px]">+</span></h3>
+        </div>
+
+        <div class="py-[30px] bg-[#2d2d2d] text-white relative px-5 sm:text-[30px] text-[20px] "><h3>Is Netflix good for kids ?  <span class="absolute right-[20px] sm:text-[30px]  px-[20px]">+</span></h3>
+        </div>
+
+   </div>
+
+</section>
+<section class="min-h-[100vh] w-[100%] bg-[#333333] text-white bg-black">
+    <div class="max-w-[1212px] mx-auto pt-[60px]">
+         <p class="text-[20px] text-center">Ready to watch? Enter your email to create or restart your membership.</p>
+
+        <div class="max-w-[800px] mx-auto sm:px-[10px] px-[40px] mt-[30px]">
+            <form action="" class="grid sm:grid-cols-[70%_auto] gap-[20px] grid-cols-1">
+                <input type="email" class="bg-[transparent] border-white border-[1px] h-[70px]  pl-[20px] text-2xl" placeholder="Email adress">
+                <button class="bg-button text-white text-center
+                px[10px] rounded-[5px] py-20px text-2xl">Get Started ></button>
+    </div>
+ <div class="pt-[100px]">
+    <a href="#"><p class="text-2xl underline mx-5">Questions? Contact us. </p></a>
+    <br>
+    <div class="grid mx-5 sm:grid-cols-4 gap-8 grid-cols-2 ">
+        <a href="#"><p class="text-xl underline">FAQ</p></a>
+        <a href="#"><p class="text-xl underline">Help Center</p></a>
+        <a href="#"><p class="text-xl underline">Account</p></a>
+        <a href="#"><p class="text-xl underline">Media Center</p></a>
+        <a href="#"><p class="text-xl underline">Investor Relations</p></a>
+        <a href="#"><p class="text-xl underline">Jobs</p></a>
+        <a href="#"><p class="text-xl underline">Ways to Watch</p></a>
+        <a href="#"><p class="text-xl underline">Terms of Use</p></a>
+        <a href="#"><p class="text-xl underline">Privacy</p></a>
+        <a href="#"><p class="text-xl underline">Cookie Preferences</p></a>
+        <a href="#"><p class="text-xl underline">Corporate Information</p></a>
+        <a href="#"><p class="text-xl underline">Contact Us</p></a>
+        <a href="#"><p class="text-xl underline">Speed Test</p></a>
+        <a href="#"><p class="text-xl underline">Legal Notices</p></a>
+        <a href="#"><p class="text-xl underline">Only on Netflix</p></a>
+    </div>
+ </div>
+ <div class="grid gap-4 grid-cols-1 pt-[50px] mx-5">
+    <p class="font-bold text-3xl"> Netflix Nepal</p>
+    <p class="text-xl py-2">This page is protected by Google reCAPTCHA to ensure you're not a bot</p>
+    <p>Thank you </p>
+ </div>
+
+</section>
+</body>
+</html> 
